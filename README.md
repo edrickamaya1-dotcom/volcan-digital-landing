@@ -5,8 +5,6 @@ maquetación y JavaScript sin frameworks, con algo más parecido a un encargo re
 
 ![Captura de la página](docs/screenshot.jpg)
 
-Demo: _pendiente_
-
 ## Qué tiene
 
 - Diseño responsive con CSS Grid y Flexbox, y menú lateral en el celular.
