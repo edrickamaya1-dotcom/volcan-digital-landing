@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Volcán Digital — Agencia de desarrollo web</title>
+  <meta name="description" content="Volcán Digital (empresa ficticia): diseño y desarrollo de sitios web, tiendas en línea y sistemas a la medida." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script>
+    // Aplica el tema guardado antes de pintar la página (evita parpadeo)
+    try {
+      const t = localStorage.getItem('theme');
+      if (t) document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <!-- ===== Navegación ===== -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Principal">
+      <a href="#inicio" class="logo">
+        <img src="assets/favicon.svg" alt="" width="32" height="32" />
+        <span>Volcán<strong>Digital</strong></span>
+      </a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#proceso">Proceso</a></li>
+        <li><a href="#precios">Precios</a></li>
+        <li><a href="#contacto" class="btn btn--small">Contáctanos</a></li>
+      </ul>
+      <div class="nav__actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Cambiar tema claro/oscuro">
+          <span class="icon-sun">☀️</span><span class="icon-moon">🌙</span>
+        </button>
+        <button class="icon-btn nav__burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="inicio">
+      <div class="container hero__grid">
+        <div class="hero__text reveal">
+          <p class="eyebrow">Agencia de desarrollo web · El Salvador</p>
+          <h1>Llevamos tu negocio <span class="gradient-text">a internet</span> con fuerza volcánica</h1>
+          <p class="lead">Diseñamos y programamos sitios web, tiendas en línea y sistemas a la medida: rápidos, seguros y fáciles de usar.</p>
+          <div class="hero__cta">
+            <a href="#contacto" class="btn">Cotiza tu proyecto</a>
+            <a href="#proyectos" class="btn btn--ghost">Ver proyectos</a>
+          </div>
+          <ul class="stats">
+            <li><strong class="counter" data-target="120">0</strong><span>Proyectos entregados</span></li>
+            <li><strong class="counter" data-target="98" data-suffix="%">0</strong><span>Clientes satisfechos</span></li>
+            <li><strong class="counter" data-target="6">0</strong><span>Años de experiencia</span></li>
+          </ul>
+        </div>
+        <div class="hero__art reveal" aria-hidden="true">
+          <div class="mock">
+            <div class="mock__bar"><i></i><i></i><i></i></div>
+            <div class="mock__body">
+              <div class="mock__line w70"></div>
+              <div class="mock__line w40"></div>
+              <div class="mock__cards"><div></div><div></div><div></div></div>
+              <div class="mock__line w90"></div>
+              <div class="mock__line w60"></div>
+            </div>
+          </div>
+          <div class="blob"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Servicios ===== -->
+    <section class="section" id="servicios">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Servicios</p>
+          <h2>Todo lo que tu empresa necesita en la web</h2>
+        </header>
+        <div class="grid grid--3">
+          <article class="card reveal"><div class="card__icon">🖥️</div><h3>Sitios web corporativos</h3><p>Páginas modernas y adaptables a celulares que transmiten confianza y generan clientes.</p></article>
+          <article class="card reveal"><div class="card__icon">🛒</div><h3>Tiendas en línea</h3><p>Catálogo, carrito y pagos para que vendas las 24 horas, con WordPress, Shopify o código a la medida.</p></article>
+          <article class="card reveal"><div class="card__icon">⚙️</div><h3>Sistemas a la medida</h3><p>Aplicaciones web con Node.js y MySQL para inventarios, reservas, reportes y más.</p></article>
+          <article class="card reveal"><div class="card__icon">📈</div><h3>SEO y analítica</h3><p>Optimizamos tu sitio para Google y medimos resultados con paneles en Power BI.</p></article>
+          <article class="card reveal"><div class="card__icon">🎓</div><h3>Plataformas educativas</h3><p>Instalamos y configuramos aulas virtuales en Moodle para colegios y empresas.</p></article>
+          <article class="card reveal"><div class="card__icon">🛡️</div><h3>Hosting y soporte</h3><p>Publicamos, mantenemos y respaldamos tu sitio con cPanel y monitoreo constante.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Proyectos con filtro ===== -->
+    <section class="section section--alt" id="proyectos">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Portafolio</p>
+          <h2>Proyectos recientes</h2>
+        </header>
+        <div class="filters" role="group" aria-label="Filtrar proyectos">
+          <button class="chip is-active" data-filter="all">Todos</button>
+          <button class="chip" data-filter="web">Sitios web</button>
+          <button class="chip" data-filter="shop">Tiendas</button>
+          <button class="chip" data-filter="system">Sistemas</button>
+        </div>
+        <div class="grid grid--3" id="projectGrid">
+          <article class="project" data-category="shop"><div class="project__img" style="--h:12"></div><div class="project__body"><span class="tag">Tienda</span><h3>ElectroShop</h3><p>Tienda de productos electrónicos con catálogo y filtros.</p></div></article>
+          <article class="project" data-category="web"><div class="project__img" style="--h:200"></div><div class="project__body"><span class="tag">Sitio web</span><h3>Café Montaña</h3><p>Sitio para cafetería con menú digital y reservas.</p></div></article>
+          <article class="project" data-category="system"><div class="project__img" style="--h:150"></div><div class="project__body"><span class="tag">Sistema</span><h3>StockFácil</h3><p>Control de inventario con reportes para una ferretería.</p></div></article>
+          <article class="project" data-category="web"><div class="project__img" style="--h:280"></div><div class="project__body"><span class="tag">Sitio web</span><h3>Clínica Sonrisa</h3><p>Sitio para clínica dental con agenda de citas.</p></div></article>
+          <article class="project" data-category="shop"><div class="project__img" style="--h:330"></div><div class="project__body"><span class="tag">Tienda</span><h3>Moda Lago</h3><p>Tienda de ropa en Shopify con pagos en línea.</p></div></article>
+          <article class="project" data-category="system"><div class="project__img" style="--h:60"></div><div class="project__body"><span class="tag">Sistema</span><h3>AulaPro</h3><p>Aula virtual en Moodle para un colegio privado.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Proceso ===== -->
+    <section class="section" id="proceso">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Cómo trabajamos</p>
+          <h2>Un proceso claro en 4 pasos</h2>
+        </header>
+        <ol class="steps">
+          <li class="reveal"><span>1</span><h3>Descubrimiento</h3><p>Entendemos tu negocio, tus clientes y tus metas.</p></li>
+          <li class="reveal"><span>2</span><h3>Diseño</h3><p>Creamos un prototipo que apruebas antes de programar.</p></li>
+          <li class="reveal"><span>3</span><h3>Desarrollo</h3><p>Programamos con buenas prácticas y control de versiones en Git.</p></li>
+          <li class="reveal"><span>4</span><h3>Lanzamiento</h3><p>Publicamos, capacitamos a tu equipo y damos soporte.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Precios ===== -->
+    <section class="section section--alt" id="precios">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Precios</p>
+          <h2>Planes para cada etapa de tu negocio</h2>
+          <div class="billing">
+            <span>Pago único</span>
+            <button class="switch" id="billingSwitch" role="switch" aria-checked="false" aria-label="Mostrar precio mensual"><span></span></button>
+            <span>Mensual</span>
+          </div>
+        </header>
+        <div class="grid grid--3">
+          <article class="price reveal"><h3>Básico</h3><p class="price__amount"><span data-once="299" data-monthly="29">$299</span></p><ul><li>Sitio de 1 página</li><li>Diseño adaptable</li><li>Formulario de contacto</li></ul><a href="#contacto" class="btn btn--ghost" data-plan="Básico">Elegir plan</a></article>
+          <article class="price price--featured reveal"><span class="badge">Más popular</span><h3>Negocio</h3><p class="price__amount"><span data-once="699" data-monthly="59">$699</span></p><ul><li>Hasta 6 páginas</li><li>SEO básico</li><li>Blog administrable</li><li>1 mes de soporte</li></ul><a href="#contacto" class="btn" data-plan="Negocio">Elegir plan</a></article>
+          <article class="price reveal"><h3>Tienda</h3><p class="price__amount"><span data-once="1299" data-monthly="99">$1299</span></p><ul><li>Tienda en línea completa</li><li>Pagos en línea</li><li>Panel de inventario</li><li>3 meses de soporte</li></ul><a href="#contacto" class="btn btn--ghost" data-plan="Tienda">Elegir plan</a></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Preguntas frecuentes ===== -->
+    <section class="section" id="faq">
+      <div class="container container--narrow">
+        <header class="section__head reveal">
+          <p class="eyebrow">Preguntas frecuentes</p>
+          <h2>¿Tienes dudas?</h2>
+        </header>
+        <div class="faq">
+          <details><summary>¿Cuánto tarda un proyecto?</summary><p>Un sitio sencillo toma de 1 a 2 semanas; una tienda en línea, de 3 a 5 semanas.</p></details>
+          <details><summary>¿Puedo editar mi sitio después?</summary><p>Sí. Te entregamos un panel administrable y una capacitación para tu equipo.</p></details>
+          <details><summary>¿Incluye dominio y hosting?</summary><p>Te ayudamos a contratarlos y configurarlos; el costo del proveedor va aparte.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contacto ===== -->
+    <section class="section section--alt" id="contacto">
+      <div class="container contact">
+        <div class="reveal">
+          <p class="eyebrow">Contacto</p>
+          <h2>Hablemos de tu proyecto</h2>
+          <p>Cuéntanos qué necesitas y te enviaremos una cotización sin costo.</p>
+          <ul class="contact__info">
+            <li>📍 San Salvador, El Salvador</li>
+            <li>✉️ hola@volcandigital.example</li>
+            <li>🕘 Lunes a viernes, 8:00 a 17:00</li>
+          </ul>
+        </div>
+        <form class="form reveal" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">Nombre</label>
+            <input id="name" name="name" type="text" autocomplete="name" required minlength="3" />
+            <small class="error" aria-live="polite"></small>
+          </div>
+          <div class="field">
+            <label for="email">Correo</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+            <small class="error" aria-live="polite"></small>
+          </div>
+          <div class="field">
+            <label for="plan">Plan de interés</label>
+            <select id="plan" name="plan">
+              <option>Todavía no sé</option><option>Básico</option><option>Negocio</option><option>Tienda</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Mensaje</label>
+            <textarea id="message" name="message" rows="4" required minlength="10"></textarea>
+            <small class="error" aria-live="polite"></small>
+          </div>
+          <button type="submit" class="btn btn--block">Enviar mensaje</button>
+          <p class="form__success" id="formSuccess" role="status" hidden>¡Gracias! Este es un sitio de demostración, así que tu mensaje no se envió a ningún lado. 😉</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Volcán Digital — empresa ficticia creada como proyecto de portafolio.</p>
+      <p>Hecho por <a href="https://github.com/edrickamaya1-dotcom" target="_blank" rel="noopener">Edrick Amaya</a></p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Volver arriba">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
